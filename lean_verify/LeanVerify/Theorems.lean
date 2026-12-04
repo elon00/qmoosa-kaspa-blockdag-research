@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_kaspa_blockdag_research_reentrancy_blocked
+#print axioms qmoosa_kaspa_blockdag_research_underpaid_rejected
+#print axioms qmoosa_kaspa_blockdag_research_zero_owner_rejected
+#print axioms qmoosa_kaspa_blockdag_research_mint_preserves_cap
+#print axioms qmoosa_kaspa_blockdag_research_mint_conserves_supply_diff
+end LeanVerify
